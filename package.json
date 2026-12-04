@@ -20,7 +20,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github.com/AppsTrace/apptrace-react-native-module.git",
+    "url": "git+https://github.com/AppsTrace/apptrace-react-native-module.git",
     "baseUrl": "https://github.com/AppsTrace/apptrace-react-native-module"
   },
   "homepage": "https://www.apptrace.cn/",
