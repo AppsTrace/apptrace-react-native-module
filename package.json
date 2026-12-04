@@ -1,14 +1,18 @@
 {
   "name": "apptrace-react-native",
   "title": "Apptrace React Native",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "description": "Apptrace React Native Module",
   "main": "index.js",
   "files": [
     "README.md",
-    "android",
+    "android/build.gradle",
+    "android/src",
     "index.js",
-    "ios",
+    "ios/ApptraceModule.h",
+    "ios/ApptraceModule.m",
+    "ios/Frameworks",
+    "ios/PrivacyInfo.xcprivacy",
     "apptrace-react-native.podspec"
   ],
   "scripts": {

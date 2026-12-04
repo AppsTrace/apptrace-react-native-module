@@ -2,6 +2,6 @@
 <Workspace
    version = "1.0">
    <FileRef
-      location = "group:/Users/alex/development/AppTrace/apptrace-react-native-master/apptrace-react-native/ios/ApptraceModule.xcodeproj">
+      location = "group:ApptraceModule.xcodeproj">
    </FileRef>
 </Workspace>

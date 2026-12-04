@@ -1,0 +1,11 @@
+node_modules/
+.gradle/
+.gradle-cache/
+.cxx/
+build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+.npmrc

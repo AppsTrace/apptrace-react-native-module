@@ -1,4 +1,1 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          package="cn.apptrace.react">
-
-</manifest>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" />
