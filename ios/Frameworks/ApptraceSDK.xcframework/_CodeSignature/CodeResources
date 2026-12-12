@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/ApptraceSDK.framework/ApptraceSDK</key>
 		<data>
-		Z6TmmluXED5kxwqttWhX8xoWEFc=
+		05u6zOyPLLCXx9pexv5htfprErY=
 		</data>
 		<key>ios-arm64/ApptraceSDK.framework/Headers/AppInfo.h</key>
 		<data>
@@ -22,15 +22,23 @@
 		</data>
 		<key>ios-arm64/ApptraceSDK.framework/Info.plist</key>
 		<data>
-		8DWQsFs0hLeR50x3ZbKfulK0Y90=
+		6tnJhO3mtI11QcxpX6zloah62h0=
 		</data>
 		<key>ios-arm64/ApptraceSDK.framework/Modules/module.modulemap</key>
 		<data>
 		v2kVBQmF96QRBEJc3lg1QRaASZA=
 		</data>
+		<key>ios-arm64/ApptraceSDK.framework/PrivacyInfo.xcprivacy</key>
+		<data>
+		6PyG/Sn5jh81qqGDYJ701GSxHBw=
+		</data>
+		<key>ios-arm64/ApptraceSDK.framework/_CodeSignature/CodeResources</key>
+		<data>
+		TAnWNQr8RFN7HZ3+sA0orN74UH8=
+		</data>
 		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/ApptraceSDK</key>
 		<data>
-		aVBwSLQt5Cx4awadSHkkZ8oRoqw=
+		joI3AyQeuq7gHM9L84fdvG6RW+c=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/Headers/AppInfo.h</key>
 		<data>
@@ -46,11 +54,19 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/Info.plist</key>
 		<data>
-		X1B79Gc/J1kYtu11eMe/hevCSFA=
+		Obafg5X2COQLveJnnnGsieI7mGU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/Modules/module.modulemap</key>
 		<data>
 		v2kVBQmF96QRBEJc3lg1QRaASZA=
+		</data>
+		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/PrivacyInfo.xcprivacy</key>
+		<data>
+		6PyG/Sn5jh81qqGDYJ701GSxHBw=
+		</data>
+		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/_CodeSignature/CodeResources</key>
+		<data>
+		AUDsb4DuKw7V9fjrMFU32sNDKd8=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -59,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CfeOwTPT5SkLdlqKeiEy6+0B7EF8cNyTqgAurm9Sn8A=
+			ndmJEcZTbkAiNcb4AhxocQvyL+J04njpzhHwXwwjR8k=
 			</data>
 		</dict>
 		<key>ios-arm64/ApptraceSDK.framework/Headers/AppInfo.h</key>
@@ -87,7 +103,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cvvxBFO+Zf/v6ayLlKBwj3dnwxbT6EWea4KpPl+3Wbo=
+			5Xag4faFgZ1VMq2pxjs8X2PPcNm9+UYkw7G0CBI/bJc=
 			</data>
 		</dict>
 		<key>ios-arm64/ApptraceSDK.framework/Modules/module.modulemap</key>
@@ -97,11 +113,25 @@
 			8o0YEE+L3ckN+ILpy1OGOirxieVPLGWkdTWf+Vc9g1o=
 			</data>
 		</dict>
+		<key>ios-arm64/ApptraceSDK.framework/PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3I1+H5p9p/M4HzB0a1kgbuYs4iW2n+O8u2YjT4RZvjU=
+			</data>
+		</dict>
+		<key>ios-arm64/ApptraceSDK.framework/_CodeSignature/CodeResources</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uNmehQpBy1MdqBFKFziUW2uw7aJ+22fRgUGS7c7QXuo=
+			</data>
+		</dict>
 		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/ApptraceSDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mJ17538iC+sIaWZYQ9EXVik6uLZ9Br5wuaSaFRs6eAI=
+			omvYNCu0/Zawr1cL9oD4C9DAPhy68MmRcwp/1oDfR2o=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/Headers/AppInfo.h</key>
@@ -129,7 +159,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FdgIWSxtojD0ldBAdwX/eeiPos48zRRSHU07d/R9JG0=
+			cGLhkf8yUZmgKj95GqChjVKE4gsdx7i2ND0AL5LhUjg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/Modules/module.modulemap</key>
@@ -137,6 +167,20 @@
 			<key>hash2</key>
 			<data>
 			8o0YEE+L3ckN+ILpy1OGOirxieVPLGWkdTWf+Vc9g1o=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3I1+H5p9p/M4HzB0a1kgbuYs4iW2n+O8u2YjT4RZvjU=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/ApptraceSDK.framework/_CodeSignature/CodeResources</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			QSFVNvMoHQRZaFw3oM6To4QK3r2X9eeQtK0q7uGN33I=
 			</data>
 		</dict>
 	</dict>

@@ -4,9 +4,9 @@ Apptrace 是一个移动应用推广追踪平台，支持免填写邀请码、�
 
 ## 安装或升级
 
-    npm install apptrace-react-native@2.0.0
+    npm install apptrace-react-native@2.0.1
 
-插件通过 React Native autolinking 接入。Android 使用 Apptrace Android SDK 1.2.1，最低 API 23，并从应用的 Gradle 仓库解析 Maven Central 依赖。iOS 使用随 npm 包分发的 Apptrace iOS SDK 1.2.1，插件最低要求 iOS 13。应用还需满足自身 React Native 版本的系统要求。
+插件通过 React Native autolinking 接入。Android 最低 API 23，从 Maven Central 解析 Apptrace SDK 1.2.2 及后续 1.2.x 补丁版本。宿主可重新解析依赖并构建来升级，发布构建建议锁定解析结果。iOS 使用随 npm 包分发的 Apptrace iOS SDK 1.2.2，插件最低要求 iOS 13。应用还需满足自身 React Native 版本的系统要求。
 
 iOS 在应用的 ios 目录执行 bundle exec pod install，然后重新构建。如果旧版应用的 Podfile 单独声明了 ApptraceSDK，请先移除该声明，避免重复链接。插件安装不需要从 CocoaPods Trunk 下载 ApptraceSDK。
 

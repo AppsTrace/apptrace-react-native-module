@@ -11,5 +11,5 @@ android {
 
 dependencies {
     implementation 'com.facebook.react:react-android'
-    implementation 'cn.apptrace.sdk:apptrace-android-sdk:1.2.1'
+    implementation 'cn.apptrace.sdk:apptrace-android-sdk:[1.2.2,1.3.0)'
 }
